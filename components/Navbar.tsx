@@ -8,6 +8,8 @@ export default function Navbar(){
             <Link href="/about">ABOUT</Link>
             <Link href="/products">PRODUCTS</Link>
             <Link href="/demo">DEMO</Link>
+            <Link href="/users">CREATE USER</Link>
+            <Link href="/userlist">USER LIST</Link>
         </nav>
     )
 }
