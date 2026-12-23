@@ -1,4 +1,5 @@
 import { connectDB } from "@/lib/db";
+import { Department } from "@/models/Department";
 import { User } from "@/models/User";
 import { NextRequest, NextResponse } from "next/server";
 
@@ -6,7 +7,11 @@ import { NextRequest, NextResponse } from "next/server";
 export async function GET(req:NextRequest) {
     
      await connectDB()
-     const foundUsers = await User.find({})
+     //const foundUsers = await User.find({})
+     const foundUsers = await User.find({}).populate({
+        path:"departmentId",
+        model:Department
+     })
      return NextResponse.json({message:"user fetced",data:foundUsers},{status:200})
 
 }

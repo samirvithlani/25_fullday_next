@@ -19,7 +19,12 @@ const userSchema = new Schema({
     status:{
         type:Boolean,
         default:true
+    },
+    departmentId:{
+        type:mongoose.Schema.ObjectId,
+        ref:"departments"
     }
+
 })
 
 
