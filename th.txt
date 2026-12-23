@@ -1,0 +1,12 @@
+API --->
+
+app/api
+api/users/route.tsx
+
+GET
+POST
+
+api/users/[id]/route.tsx
+GET
+DELETE
+PUT

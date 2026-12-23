@@ -13,5 +13,5 @@ const productSchema = new Schema({
 })
 
 export type ProductDoc = InferSchemaType<typeof productSchema>
-export const Product:Model<ProductDoc> = (mongoose.models.Product as Model<ProductDoc>) 
+export const Product:Model<ProductDoc> = (mongoose.models.products as Model<ProductDoc>) 
 || mongoose.model<ProductDoc>("products",productSchema)
